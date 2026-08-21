@@ -7,6 +7,7 @@ import {
   LOW_SEASON_MESSAGE,
   type CommercialPriceRow,
 } from "@/lib/commercial"
+import { CONTACT_EMAIL, OG_IMAGE, SITE_URL, WHATSAPP_DISPLAY } from "@/lib/site"
 
 const DESCRIPTION =
   "Condiciones de contratación y uso de Takai, el sistema de reservas para dueños de cabañas en Chile."
@@ -14,22 +15,22 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: "Términos de Servicio — Takai",
   description: DESCRIPTION,
-  alternates: { canonical: "https://www.takai.cl/terminos" },
+  alternates: { canonical: SITE_URL + "/terminos" },
   robots: { index: true, follow: true },
   openGraph: {
     title: "Términos de Servicio — Takai",
     description: DESCRIPTION,
-    url: "https://www.takai.cl/terminos",
+    url: SITE_URL + "/terminos",
     siteName: "Takai",
     locale: "es_CL",
     type: "website",
-    images: [{ url: "/og-takai.jpg", width: 1200, height: 630, alt: "Términos de Servicio de Takai" }],
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "Términos de Servicio de Takai" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Términos de Servicio — Takai",
     description: DESCRIPTION,
-    images: ["/og-takai.jpg"],
+    images: [OG_IMAGE],
   },
 }
 
@@ -171,7 +172,7 @@ export default function TerminosPage() {
 
           <h2>12. Contacto</h2>
           <p>
-            <a href="mailto:contacto@takai.cl">contacto@takai.cl</a> · WhatsApp +56 9 5523 0900
+            <a href={"mailto:" + CONTACT_EMAIL}>{CONTACT_EMAIL}</a> · WhatsApp {WHATSAPP_DISPLAY}
           </p>
         </article>
       </main>

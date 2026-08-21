@@ -1,15 +1,14 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { articles } from "@/lib/articles"
+import { BLOG_URL, OG_IMAGE_URL } from "@/lib/site"
 import Nav from "../components/Nav"
 import Footer from "../components/Footer"
 import WhatsAppFab from "../components/WhatsAppFab"
 
-const BLOG_URL = "https://www.takai.cl/blog"
 const BLOG_TITLE = "Blog de Takai — Guías para dueños de cabañas"
 const BLOG_DESCRIPTION =
   "Guías directas para ordenar las reservas de tus cabañas, evitar fechas duplicadas, cobrar sin comisión y administrar tu calendario."
-const SOCIAL_IMAGE = "https://www.takai.cl/og-takai.jpg"
 
 export const metadata: Metadata = {
   title: BLOG_TITLE,
@@ -22,13 +21,13 @@ export const metadata: Metadata = {
     siteName: "Takai",
     title: BLOG_TITLE,
     description: BLOG_DESCRIPTION,
-    images: [{ url: SOCIAL_IMAGE, width: 1200, height: 630, alt: "Takai, sistema de reservas para cabañas" }],
+    images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: "Takai, sistema de reservas para cabañas" }],
   },
   twitter: {
     card: "summary_large_image",
     title: BLOG_TITLE,
     description: BLOG_DESCRIPTION,
-    images: [SOCIAL_IMAGE],
+    images: [OG_IMAGE_URL],
   },
 }
 

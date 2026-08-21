@@ -2,8 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import Footer from "./components/Footer"
 import Nav from "./components/Nav"
-
-const WA = "https://wa.me/56955230900?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Takai"
+import { WHATSAPP_INFO } from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "Página no encontrada — Takai",
@@ -33,7 +32,7 @@ export default function NotFound() {
               <Link href="/" className="tk-not-found-primary">
                 Volver al inicio
               </Link>
-              <a href={WA} target="_blank" rel="noopener noreferrer" className="tk-not-found-secondary">
+              <a href={WHATSAPP_INFO} target="_blank" rel="noopener noreferrer" className="tk-not-found-secondary">
                 Hablar por WhatsApp
               </a>
             </div>

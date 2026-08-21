@@ -1,7 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
-
-const WA = "https://wa.me/56955230900?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Takai"
+import { CONTACT_EMAIL, REGISTRO_URL, SOCIAL_INSTAGRAM, WHATSAPP_DISPLAY, WHATSAPP_INFO } from "@/lib/site"
 
 export default function Footer() {
   return (
@@ -13,9 +12,9 @@ export default function Footer() {
               <Image
                 src="/takai-hawk-nobg.webp"
                 alt=""
-                width={687}
-                height={400}
-                sizes="50px"
+                width={256}
+                height={149}
+                sizes="72px"
                 className="tk-footer-mark"
               />
               <span className="tk-footer-name">TAKAI</span>
@@ -62,18 +61,18 @@ export default function Footer() {
 
           <FooterNav title="Contacto" label="Contacto">
             <li>
-              <a href={WA} target="_blank" rel="noopener noreferrer" className="tk-footer-link">
-                WhatsApp +56 9 5523 0900
+              <a href={WHATSAPP_INFO} target="_blank" rel="noopener noreferrer" className="tk-footer-link">
+                WhatsApp {WHATSAPP_DISPLAY}
               </a>
             </li>
             <li>
-              <a href="mailto:contacto@takai.cl" className="tk-footer-link">
-                contacto@takai.cl
+              <a href={"mailto:" + CONTACT_EMAIL} className="tk-footer-link">
+                {CONTACT_EMAIL}
               </a>
             </li>
             <li>
               <a
-                href="https://reservas.takai.cl/registro"
+                href={REGISTRO_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="tk-footer-link"
@@ -83,7 +82,7 @@ export default function Footer() {
             </li>
             <li>
               <a
-                href="https://www.instagram.com/takai.ia/"
+                href={SOCIAL_INSTAGRAM}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="tk-footer-link"

@@ -1,6 +1,5 @@
 export const NO_SCRIPT_STYLES = [
   "html{scroll-padding-top:8rem}",
-  ".tk-reveal{transform:none!important;opacity:1!important}",
   ".tk-site-header{border-color:rgba(30,42,35,.12)!important;background:var(--tk-crema)!important;box-shadow:0 8px 30px rgba(19,26,22,.06)!important}",
   ".tk-brand-mark{filter:brightness(0) saturate(100%) invert(40%) sepia(57%) saturate(1244%) hue-rotate(337deg) brightness(88%) contrast(87%)!important}",
   ".tk-brand-name{color:var(--tk-tinta)!important}",

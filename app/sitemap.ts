@@ -1,10 +1,9 @@
 import type { MetadataRoute } from "next"
 import { articles } from "@/lib/articles"
-
-const BASE = "https://www.takai.cl"
+import { SITE_LAST_UPDATED, SITE_URL as BASE } from "@/lib/site"
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastUpdated = new Date("2026-08-11T00:00:00-04:00")
+  const lastUpdated = new Date(SITE_LAST_UPDATED + "T00:00:00-04:00")
   return [
     { url: BASE, lastModified: lastUpdated, changeFrequency: "weekly", priority: 1 },
     { url: BASE + "/blog", lastModified: lastUpdated, changeFrequency: "weekly", priority: 0.7 },

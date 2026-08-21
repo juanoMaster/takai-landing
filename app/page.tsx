@@ -12,27 +12,25 @@ import {
   LOW_SEASON_MESSAGE,
   type CommercialPriceRow,
 } from "@/lib/commercial"
-
-const WA_START = "https://wa.me/56955230900?text=Hola%2C%20quiero%20incorporar%20mis%20caba%C3%B1as%20a%20Takai"
-const WA_INFO = "https://wa.me/56955230900?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Takai"
-const REGISTRO_URL = "https://reservas.takai.cl/registro"
+import { serializeJsonLd } from "@/lib/json-ld"
+import { OG_IMAGE, REGISTRO_URL, SITE_URL, WHATSAPP_INFO, WHATSAPP_START } from "@/lib/site"
 
 const HOME_TITLE = "Takai — Sistema de reservas para cabañas en Chile"
 const HOME_DESCRIPTION =
   "Página de reservas, calendario y panel autoadministrable para dueños de cabañas. Cobra directo, administra tus fechas y paga cero comisión."
 
 export const metadata: Metadata = {
-  alternates: { canonical: "https://www.takai.cl" },
+  alternates: { canonical: SITE_URL },
   openGraph: {
     title: HOME_TITLE,
     description: HOME_DESCRIPTION,
-    url: "https://www.takai.cl",
+    url: SITE_URL,
     siteName: "Takai",
     locale: "es_CL",
     type: "website",
     images: [
       {
-        url: "/og-takai.jpg",
+        url: OG_IMAGE,
         width: 1200,
         height: 630,
         alt: "Takai — Sistema de reservas para cabañas en Chile",
@@ -111,7 +109,7 @@ const CASOS = [
 function Frame({ url, children }: { url: string; children: React.ReactNode }) {
   return (
     <div className="tk-frame">
-      <div className="tk-frame-bar">
+      <div className="tk-frame-bar" aria-hidden="true">
         <span className="tk-frame-dot" />
         <span className="tk-frame-dot" />
         <span className="tk-frame-dot" />
@@ -200,7 +198,7 @@ export default function Home() {
               </p>
               <div className="tk-hero-actions">
                 <a
-                  href={WA_START}
+                  href={WHATSAPP_START}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="tk-button tk-button-copper tk-hero-primary"
@@ -439,7 +437,7 @@ export default function Home() {
           <Reveal delay={200}>
             <div className="tk-pricing-actions">
               <a
-                href={WA_START}
+                href={WHATSAPP_START}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="tk-button tk-button-dark"
@@ -481,7 +479,7 @@ export default function Home() {
                     Regístrate en línea
                   </a>
                   <a
-                    href={WA_INFO}
+                    href={WHATSAPP_INFO}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="tk-button tk-button-outline-light tk-signup-button"
@@ -521,7 +519,7 @@ export default function Home() {
         </section>
 
         <section id="faq" className="tk-faq">
-          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(faqJsonLd) }} />
           <div className="tk-faq-layout">
             <div className="tk-faq-heading">
               <Reveal>
@@ -532,7 +530,7 @@ export default function Home() {
                 <p className="tk-faq-intro">
                   ¿Te quedó una duda? Escríbenos. Te responde una persona.
                 </p>
-                <a href={WA_INFO} target="_blank" rel="noopener noreferrer" className="tk-drawn-link tk-faq-action">
+                <a href={WHATSAPP_INFO} target="_blank" rel="noopener noreferrer" className="tk-drawn-link tk-faq-action">
                   Preguntar por WhatsApp →
                 </a>
               </Reveal>
@@ -547,7 +545,7 @@ export default function Home() {
           <div className="tk-final-layout">
             <div className="tk-final-copy">
               <Reveal>
-                <Image src="/takai-hawk-nobg.webp" alt="" width={69} height={40} sizes="69px" className="tk-final-mark" />
+                <Image src="/takai-hawk-nobg.webp" alt="" width={256} height={149} sizes="83px" className="tk-final-mark" />
                 <h2 className="tk-final-title">
                   Recibe la reserva. <em className="tk-final-title-accent">No otra consulta pendiente.</em>
                 </h2>
@@ -555,7 +553,7 @@ export default function Home() {
                   Cuéntanos cuántas cabañas tienes y deja tu página funcionando en horas.
                 </p>
                 <div className="tk-final-actions">
-                  <a href={WA_START} target="_blank" rel="noopener noreferrer" className="tk-button tk-button-copper tk-final-button">
+                  <a href={WHATSAPP_START} target="_blank" rel="noopener noreferrer" className="tk-button tk-button-copper tk-final-button">
                     Empezar por WhatsApp
                   </a>
                   <a

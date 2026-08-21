@@ -1,5 +1,5 @@
 export const BASE_STYLES = [
-  ":root{--tk-crema:#F4F0E6;--tk-crema-deep:#EAE3D2;--tk-tinta:#1E2A23;--tk-tinta-soft:#2C3A31;--tk-noche:#131A16;--tk-humo:#8A8578;--tk-ceniza:#5A554A;--tk-cobre:#B4552D;--tk-cobre-light:#C96A42;--tk-cobre-dark:#8F4020;--tk-wa:#25D366;--font-serif:var(--font-fraunces);--font-sans:var(--font-archivo);--tk-ease:cubic-bezier(.22,1,.36,1)}",
+  ":root{--tk-crema:#F4F0E6;--tk-crema-deep:#EAE3D2;--tk-tinta:#1E2A23;--tk-tinta-soft:#2C3A31;--tk-noche:#131A16;--tk-ceniza:#5A554A;--tk-cobre:#B4552D;--tk-cobre-light:#C96A42;--tk-cobre-dark:#8F4020;--tk-wa:#25D366;--tk-wa-deep:#168342;--tk-ease:cubic-bezier(.22,1,.36,1)}",
   "*{box-sizing:border-box}",
   "html{scroll-behavior:smooth;scroll-padding-top:5rem}",
   "body{margin:0;background:var(--tk-crema);color:var(--tk-tinta);font-family:var(--font-archivo),system-ui,sans-serif;-webkit-font-smoothing:antialiased}",

@@ -3,17 +3,11 @@ import { notFound } from "next/navigation"
 import Link from "next/link"
 import { articles, getArticleBySlug } from "@/lib/articles"
 import { LOW_SEASON_MESSAGE } from "@/lib/commercial"
+import { serializeJsonLd } from "@/lib/json-ld"
+import { BLOG_URL, LOGO_IMAGE_URL, OG_IMAGE_URL, REGISTRO_URL, SITE_URL, WHATSAPP_START } from "@/lib/site"
 import Nav from "../../components/Nav"
 import Footer from "../../components/Footer"
 import WhatsAppFab from "../../components/WhatsAppFab"
-
-const SITE_URL = "https://www.takai.cl"
-const BLOG_URL = SITE_URL + "/blog"
-const SOCIAL_IMAGE = SITE_URL + "/og-takai.jpg"
-const LOGO_IMAGE = SITE_URL + "/takai-logo.png"
-const REGISTRATION_URL = "https://reservas.takai.cl/registro"
-const WHATSAPP_URL =
-  "https://wa.me/56955230900?text=Hola%2C%20quiero%20incorporar%20mis%20caba%C3%B1as%20a%20Takai"
 
 export async function generateStaticParams() {
   return articles.map((article) => ({ slug: article.slug }))
@@ -48,13 +42,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       publishedTime: article.date,
       modifiedTime: article.updatedDate,
       authors: ["Takai"],
-      images: [{ url: SOCIAL_IMAGE, width: 1200, height: 630, alt: "Takai — reservas directas para cabañas" }],
+      images: [{ url: OG_IMAGE_URL, width: 1200, height: 630, alt: "Takai — reservas directas para cabañas" }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description: article.description,
-      images: [SOCIAL_IMAGE],
+      images: [OG_IMAGE_URL],
     },
   }
 }
@@ -67,13 +61,6 @@ function formatDate(dateStr: string) {
     day: "numeric",
     timeZone: "UTC",
   })
-}
-
-function serializeJsonLd(value: Record<string, unknown>) {
-  return JSON.stringify(value)
-    .replace(/</g, "\\u003c")
-    .replace(/\u2028/g, "\\u2028")
-    .replace(/\u2029/g, "\\u2029")
 }
 
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
@@ -114,14 +101,14 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       name: "Takai",
       logo: {
         "@type": "ImageObject",
-        url: LOGO_IMAGE,
+        url: LOGO_IMAGE_URL,
         width: 166,
         height: 128,
       },
     },
     image: {
       "@type": "ImageObject",
-      url: SOCIAL_IMAGE,
+      url: OG_IMAGE_URL,
       width: 1200,
       height: 630,
     },
@@ -209,7 +196,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           </p>
           <div className="tk-article-cta-actions">
             <a
-              href={WHATSAPP_URL}
+              href={WHATSAPP_START}
               target="_blank"
               rel="noopener noreferrer"
               className="tk-editorial-button-copper"
@@ -217,7 +204,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               Empezar por WhatsApp
             </a>
             <a
-              href={REGISTRATION_URL}
+              href={REGISTRO_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="tk-article-register tk-link-draw"

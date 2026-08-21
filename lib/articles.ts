@@ -1,5 +1,6 @@
 import {
   ACTIVATION_PRICES,
+  ACTIVATION_SUMMARY,
   ANNUAL_PRICES,
   ANNUAL_SUMMARY,
   LOW_SEASON_MESSAGE,
@@ -267,8 +268,9 @@ export const articles: Article[] = [
       },
       {
         heading: "Cómo se cobra el servicio",
-        body:
-          "La activación cuesta $99.000 para 1 a 3 cabañas, $150.000 para 4 a 7 y $250.000 para 8 a 10; para más de 11, el valor es a cotizar. " + ANNUAL_SUMMARY,
+        // Los montos salen de commercial.ts a propósito: escritos a mano aquí,
+        // quedaban desfasados en cuanto cambiara la tabla publicada.
+        body: ACTIVATION_SUMMARY + " " + ANNUAL_SUMMARY,
         highlight: LOW_SEASON_MESSAGE,
       },
       {

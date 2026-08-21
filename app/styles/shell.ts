@@ -70,8 +70,11 @@ export const SHELL_STYLES = [
   ".tk-whatsapp-icon{display:block;flex:0 0 auto}",
   ".tk-whatsapp-label{max-width:0;overflow:hidden;font-size:13px;font-weight:600;white-space:nowrap;transition:max-width .5s var(--tk-ease)}",
   ".tk-whatsapp-fab:hover .tk-whatsapp-label,.tk-whatsapp-fab:focus-visible .tk-whatsapp-label{max-width:8.75rem}",
-  ".tk-reveal{transform:translateY(26px);opacity:0;transition:opacity .8s var(--tk-ease),transform .8s var(--tk-ease)}",
-  ".tk-reveal.tk-reveal--visible{transform:none;opacity:1}",
+  // El estado oculto vive detrás de data-js para que la página siga siendo
+  // legible si el JavaScript no llega a correr. :where() deja la especificidad en
+  // 0,1,0 y así la regla de prefers-reduced-motion de más abajo sigue ganando.
+  ":where([data-js=on]) .tk-reveal{transform:translateY(26px);opacity:0;transition:opacity .8s var(--tk-ease),transform .8s var(--tk-ease)}",
+  ":where([data-js=on]) .tk-reveal.tk-reveal--visible{transform:none;opacity:1}",
   ".tk-not-found-page{display:flex;min-height:100vh;flex-direction:column;background:var(--tk-crema)}",
   ".tk-not-found-main{display:flex;flex:1;align-items:center;width:100%;max-width:1200px;margin:0 auto;padding:8rem 1.25rem 6rem}",
   ".tk-not-found-grid{display:grid;align-items:center;width:100%;gap:2.5rem}",

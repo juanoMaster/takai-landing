@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Nav from "../components/Nav"
 import Footer from "../components/Footer"
+import { CONTACT_EMAIL, OG_IMAGE, SITE_URL, WHATSAPP_DISPLAY } from "@/lib/site"
 
 const DESCRIPTION =
   "Cómo Takai trata los datos personales de propietarios, huéspedes y personas que contactan el servicio."
@@ -8,22 +9,22 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: "Política de Privacidad — Takai",
   description: DESCRIPTION,
-  alternates: { canonical: "https://www.takai.cl/privacidad" },
+  alternates: { canonical: SITE_URL + "/privacidad" },
   robots: { index: true, follow: true },
   openGraph: {
     title: "Política de Privacidad — Takai",
     description: DESCRIPTION,
-    url: "https://www.takai.cl/privacidad",
+    url: SITE_URL + "/privacidad",
     siteName: "Takai",
     locale: "es_CL",
     type: "website",
-    images: [{ url: "/og-takai.jpg", width: 1200, height: 630, alt: "Política de Privacidad de Takai" }],
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: "Política de Privacidad de Takai" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Política de Privacidad — Takai",
     description: DESCRIPTION,
-    images: ["/og-takai.jpg"],
+    images: [OG_IMAGE],
   },
 }
 
@@ -60,7 +61,7 @@ export default function PrivacidadPage() {
           <p>
             El responsable del tratamiento es <strong>Juan Luis Núñez Valenzuela</strong>, RUT 16.128.225-1, operador de
             Takai, con domicilio en Chile. Para consultas o solicitudes sobre privacidad, puedes escribir a{" "}
-            <a href="mailto:contacto@takai.cl">contacto@takai.cl</a> o al WhatsApp +56 9 5523 0900.
+            <a href={"mailto:" + CONTACT_EMAIL}>{CONTACT_EMAIL}</a> o al WhatsApp {WHATSAPP_DISPLAY}.
           </p>
 
           <h2>2. Datos que tratamos</h2>
@@ -197,7 +198,7 @@ export default function PrivacidadPage() {
             basa en tu autorización, puedes revocarla para el futuro cuando corresponda.
           </p>
           <p>
-            Para ejercer estos derechos, escribe a <a href="mailto:contacto@takai.cl">contacto@takai.cl</a> e indica tu
+            Para ejercer estos derechos, escribe a <a href={"mailto:" + CONTACT_EMAIL}>{CONTACT_EMAIL}</a> e indica tu
             nombre, la solicitud que deseas realizar y la información necesaria para verificar tu identidad. La
             solicitud será respondida dentro de los plazos y condiciones establecidos por la normativa vigente.
           </p>
@@ -232,8 +233,8 @@ export default function PrivacidadPage() {
 
           <h2>15. Contacto</h2>
           <p>
-            Dudas o solicitudes sobre privacidad: <a href="mailto:contacto@takai.cl">contacto@takai.cl</a> · WhatsApp
-            +56 9 5523 0900.
+            Dudas o solicitudes sobre privacidad: <a href={"mailto:" + CONTACT_EMAIL}>{CONTACT_EMAIL}</a> · WhatsApp{" "}
+            {WHATSAPP_DISPLAY}.
           </p>
         </article>
       </main>

@@ -38,8 +38,11 @@ export const EDITORIAL_STYLES = [
   ".tk-article-cta-title em{color:var(--tk-cobre-light)}",
   ".tk-article-cta-copy{max-width:520px;margin:1rem 0 0;color:rgba(244,240,230,.78);font-size:14.5px;line-height:1.7}",
   ".tk-article-cta-actions{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin-top:1.75rem}",
-  ".tk-editorial-button-copper{display:inline-block;padding:.875rem 1.75rem;border-radius:.375rem;background:var(--tk-cobre-dark);color:var(--tk-crema);font-size:14.5px;font-weight:600;transition:background-color .3s}",
-  ".tk-editorial-button-copper:hover{background:var(--tk-cobre-dark)}",
+  ".tk-editorial-button-copper{display:inline-block;padding:.875rem 1.75rem;border-radius:.375rem;background:var(--tk-cobre-dark);color:var(--tk-crema);font-size:14.5px;font-weight:600;box-shadow:0 0 0 0 rgba(180,85,45,0);transition:box-shadow .3s var(--tk-ease)}",
+  // El hover era idéntico al estado normal, así que no había respuesta visible. Se
+  // señala con un halo cobre en vez de aclarar el fondo: --tk-cobre bajo texto crema
+  // deja 4.31:1 y no llega al AA de 4.5:1 para un texto de 14.5px.
+  ".tk-editorial-button-copper:hover{box-shadow:0 10px 26px -10px rgba(180,85,45,.85)}",
   ".tk-article-register{color:var(--tk-crema);font-size:14px;font-weight:600}",
   ".tk-legal{margin-top:1.5rem}",
   ".tk-legal h2{margin:3rem 0 0;color:var(--tk-tinta);font-family:var(--font-fraunces),Georgia,serif;font-size:1.5rem;font-weight:600}",

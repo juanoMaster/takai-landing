@@ -3,11 +3,8 @@
 import Image from "next/image"
 import Link from "next/link"
 import { useCallback, useEffect, useRef, useState } from "react"
+import { REGISTRO_URL, WHATSAPP_START } from "@/lib/site"
 import { NO_SCRIPT_STYLES } from "../styles/noscript"
-
-const WA_START =
-  "https://wa.me/56955230900?text=Hola%2C%20quiero%20incorporar%20mis%20caba%C3%B1as%20a%20Takai"
-const REGISTRO_URL = "https://reservas.takai.cl/registro"
 
 const LINKS: Array<{ href: string; label: string }> = [
   { href: "/#como-funciona", label: "Cómo funciona" },
@@ -81,8 +78,12 @@ export default function Nav({ overDark = false }: { overDark?: boolean }) {
       if (focusableItems.length === 0) return
 
       const currentIndex = focusableItems.indexOf(document.activeElement as HTMLElement)
-      const isLeavingBackwards = event.shiftKey && currentIndex <= 0
-      const isLeavingForwards = !event.shiftKey && currentIndex === focusableItems.length - 1
+      // -1 pasa cuando el foco quedó fuera del menú, por ejemplo al hacer clic en una
+      // zona vacía del panel. Sin tratarlo, un Tab hacia adelante salta al skip link y
+      // sigue por la página que está detrás del overlay.
+      const isOutside = currentIndex === -1
+      const isLeavingBackwards = event.shiftKey && (isOutside || currentIndex === 0)
+      const isLeavingForwards = !event.shiftKey && (isOutside || currentIndex === focusableItems.length - 1)
 
       if (isLeavingBackwards || isLeavingForwards) {
         event.preventDefault()
@@ -112,8 +113,8 @@ export default function Nav({ overDark = false }: { overDark?: boolean }) {
             <Image
               src="/takai-hawk-nobg.webp"
               alt=""
-              width={687}
-              height={400}
+              width={256}
+              height={149}
               sizes="55px"
               className="tk-brand-mark"
               data-tone={solid ? "dark" : "light"}
@@ -130,7 +131,7 @@ export default function Nav({ overDark = false }: { overDark?: boolean }) {
                 {link.label}
               </Link>
             ))}
-            <a href={WA_START} target="_blank" rel="noopener noreferrer" className="tk-nav-cta">
+            <a href={WHATSAPP_START} target="_blank" rel="noopener noreferrer" className="tk-nav-cta">
               Empezar
             </a>
           </div>
@@ -177,7 +178,7 @@ export default function Nav({ overDark = false }: { overDark?: boolean }) {
               {link.label}
             </Link>
           ))}
-          <a href={WA_START} target="_blank" rel="noopener noreferrer" className="tk-noscript-cta">
+          <a href={WHATSAPP_START} target="_blank" rel="noopener noreferrer" className="tk-noscript-cta">
             Empezar
           </a>
           <a href={REGISTRO_URL} target="_blank" rel="noopener noreferrer" className="tk-noscript-link">
@@ -212,7 +213,7 @@ export default function Nav({ overDark = false }: { overDark?: boolean }) {
           ))}
         </div>
         <a
-          href={WA_START}
+          href={WHATSAPP_START}
           target="_blank"
           rel="noopener noreferrer"
           tabIndex={open ? 0 : -1}

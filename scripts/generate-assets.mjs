@@ -32,3 +32,30 @@ await sharp(ogBackground)
   .composite([{ input: ogOverlay }])
   .jpeg({ quality: 84, progressive: true, mozjpeg: true })
   .toFile(path.join(root, "public", "og-takai.jpg"))
+
+// Iconos cuadrados. El favicon anterior era el logo de 166x128: al no ser cuadrado,
+// el navegador lo deformaba en cada pestaña, y no existía apple-touch-icon, así que
+// iOS usaba una captura al guardar el sitio en la pantalla de inicio.
+const markSource = path.join(root, "public", "takai-hawk-nobg.webp")
+const ICON_BACKGROUND = { r: 0x13, g: 0x1a, b: 0x16, alpha: 1 } // --tk-noche
+
+async function buildIcon(size, fileName) {
+  const padding = Math.round(size * 0.18)
+  const mark = await sharp(markSource)
+    .resize(size - padding * 2, size - padding * 2, {
+      fit: "contain",
+      background: { r: 0, g: 0, b: 0, alpha: 0 },
+    })
+    .toBuffer()
+
+  await sharp({
+    create: { width: size, height: size, channels: 4, background: ICON_BACKGROUND },
+  })
+    .composite([{ input: mark, gravity: "centre" }])
+    .png({ compressionLevel: 9, palette: true })
+    .toFile(path.join(root, "public", fileName))
+}
+
+await buildIcon(32, "favicon-32.png")
+await buildIcon(192, "favicon-192.png")
+await buildIcon(180, "apple-touch-icon.png")

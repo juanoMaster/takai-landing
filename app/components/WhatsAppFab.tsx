@@ -1,6 +1,7 @@
 "use client"
 
 import { useEffect, useState } from "react"
+import { WHATSAPP_INFO } from "@/lib/site"
 
 export default function WhatsAppFab() {
   const [visible, setVisible] = useState(false)
@@ -14,7 +15,7 @@ export default function WhatsAppFab() {
 
   return (
     <a
-      href="https://wa.me/56955230900?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Takai"
+      href={WHATSAPP_INFO}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Escríbenos por WhatsApp"
