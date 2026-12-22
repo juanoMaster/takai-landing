@@ -80,18 +80,15 @@ const FAQS: Faq[] = [
   },
   {
     q: "¿Puedo registrarme sin hablar primero por WhatsApp?",
-    a: "Sí. El formulario en línea está abierto a cualquier hora: cargas los datos de tu negocio, tus cabañas con sus precios y la cuenta donde recibes las transferencias. Nos llega el aviso apenas lo envías y te contactamos para revisar los datos y activar tu página.",
+    a: "Sí. El formulario en línea está abierto a cualquier hora: cargas los datos de tu negocio, tus cabañas con sus precios y la cuenta donde recibes las transferencias. Tu página y tu panel quedan listos al terminar, con 30 días de prueba gratis. La activación se paga antes de que termine la prueba.",
+  },
+  {
+    q: "¿Puedo recibir reservas todo el año?",
+    a: "Tu página está siempre abierta y recibe reservas para fechas de diciembre a febrero. Para recibir reservas en cualquier fecha del año hay un extra de $50.000.",
   },
 ]
 
 const CASOS = [
-  {
-    img: "/imagenes/pagina-majoaal.webp",
-    name: "Cabañas Majoaal",
-    place: "Licán Ray · Chile",
-    desc: "Cuatro cabañas entre bosque nativo con su disponibilidad y precios en una sola página.",
-    url: "https://reservas.takai.cl/cabanas-majoaal-licanray",
-  },
   {
     img: "/imagenes/pagina-el-mirador.webp",
     name: "Cabañas El Mirador",
@@ -469,7 +466,7 @@ export default function Home() {
                 <p className="tk-signup-text">
                   No necesitas esperar a que te contestemos. El formulario está abierto a cualquier hora: cargas los
                   datos de tu negocio, tus cabañas con sus precios y la cuenta donde quieres recibir las
-                  transferencias. Al enviarlo nos llega el aviso y te contactamos para terminar la activación.
+                  transferencias. Al terminar, tu página y tu panel quedan listos, con 30 días de prueba gratis.
                 </p>
                 <div className="tk-signup-actions">
                   <a
@@ -490,8 +487,8 @@ export default function Home() {
                   </a>
                 </div>
                 <p className="tk-signup-note">
-                  Tu página no se publica sola: revisamos que los datos y la cuenta bancaria estén correctos antes de
-                  activarla.
+                  Revisa bien los datos de tu cuenta bancaria: ahí te transfieren tus huéspedes. La activación se paga antes
+                  de que terminen los 30 días.
                 </p>
               </Reveal>
 
@@ -503,7 +500,7 @@ export default function Home() {
                       { title: "Tu negocio", text: "Nombre, dónde estás y cómo te contactamos." },
                       { title: "Tus cabañas", text: "Cuántas son, para cuántas personas y su precio por noche." },
                       { title: "Dónde recibes tu dinero", text: "Los datos de la cuenta a la que te transfiere el huésped." },
-                      { title: "Revisa y confirma", text: "Verificas todo y envías tu solicitud." },
+                      { title: "Revisa y confirma", text: "Verificas todo y recibes el enlace a tu panel." },
                     ].map((step, index) => (
                       <li key={step.title} className="tk-signup-step">
                         <span className="tk-signup-step-number" aria-hidden="true">0{index + 1}</span>
