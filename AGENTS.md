@@ -26,8 +26,8 @@ Este repositorio no contiene la lógica de reservas. El registro, las páginas d
 ## Modelo comercial publicado
 
 - Activación, pago único: 1–3 cabañas $99.000; 4–7 $150.000; 8–10 $250.000; más de 11, a cotizar.
-- Anualidad, cobrada solo entre diciembre y marzo: 1–3 cabañas $250.000; 4–7 $370.000; 8–10 $550.000; más de 11, a cotizar.
-- Mensaje obligatorio junto a precios: **“De abril a noviembre no paga nada.”**
+- Anualidad, cobrada solo entre diciembre y febrero: 1–3 cabañas $250.000; 4–7 $370.000; 8–10 $550.000; más de 11, a cotizar.
+- Mensaje obligatorio junto a precios: **“De marzo a noviembre no paga nada.”**
 - Cero comisión por reserva. Todos los valores están en CLP.
 
 ## Qué sí comunica la landing

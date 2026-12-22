@@ -48,7 +48,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "¿Cuándo se cobra la anualidad?",
-    a: "La anualidad se cobra una vez al año y solo entre diciembre y marzo. De abril a noviembre no pagas nada. Su valor depende de cuántas cabañas administras y está publicado en esta misma página.",
+    a: "La anualidad se cobra una vez al año y solo entre diciembre y febrero. De marzo a noviembre no pagas nada. Su valor depende de cuántas cabañas administras y está publicado en esta misma página.",
   },
   {
     q: "¿Takai cobra comisión por mis reservas?",
@@ -257,7 +257,7 @@ export default function Home() {
 
         <section className="tk-benefits-strip" aria-label="Ventajas principales">
           <div className="tk-benefits-list">
-            {["0% de comisión", "Calendario que se bloquea solo", "Panel autoadministrable", "Abril a noviembre: $0"].map((text) => (
+            {["0% de comisión", "Calendario que se bloquea solo", "Panel autoadministrable", "Marzo a noviembre: $0"].map((text) => (
               <p key={text} className="tk-benefit-item">{text}</p>
             ))}
           </div>
@@ -423,7 +423,7 @@ export default function Home() {
               <PriceTable title="Activación" note="Pago único al incorporarse" rows={ACTIVATION_PRICES} />
             </Reveal>
             <Reveal delay={120}>
-              <PriceTable title="Anualidad" note="Se cobra solo entre diciembre y marzo" rows={ANNUAL_PRICES} />
+              <PriceTable title="Anualidad" note="Se cobra solo entre diciembre y febrero" rows={ANNUAL_PRICES} />
             </Reveal>
           </div>
 
