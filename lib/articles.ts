@@ -76,14 +76,14 @@ export const articles: Article[] = [
     slug: "cuanto-cuesta-sistema-reservas-cabanas-chile",
     title: "¿Cuánto cuesta Takai para tus cabañas?",
     description:
-      "Revisa la activación y la anualidad vigentes de Takai según tu número de cabañas. Sin cobros por reserva y sin pagos entre abril y noviembre.",
+      "Revisa la activación y la anualidad vigentes de Takai según tu número de cabañas. Sin cobros por reserva y sin pagos entre marzo y noviembre.",
     date: "2026-04-08",
     updatedDate: "2026-08-11",
     readTime: "5 min",
     sections: [
       {
         body:
-          "Antes de incorporar un sistema de reservas necesitas saber qué vas a pagar, cuándo se cobra y qué incluye. En Takai el precio depende de cuántas cabañas administras. Hay una activación al incorporarte y una anualidad que se cobra solo entre diciembre y marzo. Todos los montos están en pesos chilenos.",
+          "Antes de incorporar un sistema de reservas necesitas saber qué vas a pagar, cuándo se cobra y qué incluye. En Takai el precio depende de cuántas cabañas administras. Hay una activación al incorporarte y una anualidad que se cobra solo entre diciembre y febrero. Todos los montos están en pesos chilenos.",
       },
       {
         heading: "Activación — pago único al incorporarse",
@@ -92,7 +92,7 @@ export const articles: Article[] = [
         prices: ACTIVATION_PRICES.map(([cabins, price]) => ({ cabins, price })),
       },
       {
-        heading: "Anualidad — se cobra solo entre diciembre y marzo",
+        heading: "Anualidad — se cobra solo entre diciembre y febrero",
         body:
           "La anualidad también se calcula según el número de cabañas que administras.",
         prices: ANNUAL_PRICES.map(([cabins, price]) => ({ cabins, price })),
@@ -111,7 +111,7 @@ export const articles: Article[] = [
       {
         heading: "Un cobro pensado para un negocio de temporada",
         body:
-          "La anualidad se concentra entre diciembre y marzo, cuando normalmente estás operando la temporada. Entre abril y noviembre Takai no te cobra. Tampoco convierte la anualidad en cuotas ni agrega cargos por cada reserva.",
+          "La anualidad se concentra entre diciembre y febrero, cuando normalmente estás operando la temporada. Entre marzo y noviembre Takai no te cobra. Tampoco convierte la anualidad en cuotas ni agrega cargos por cada reserva.",
       },
       {
         body:

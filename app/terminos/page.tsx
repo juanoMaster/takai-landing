@@ -66,7 +66,7 @@ export default function TerminosPage() {
           Términos de Servicio
         </h1>
         <p className="tk-editorial-date tk-muted">
-          Última actualización: 11 de agosto de 2026
+          Última actualización: 22 de diciembre de 2026
         </p>
 
         <article className="tk-legal">
@@ -93,8 +93,8 @@ export default function TerminosPage() {
           <p>La activación se paga una sola vez al incorporarse. Sus precios vigentes son:</p>
           <PriceTable rows={ACTIVATION_PRICES} label="Precios de activación de Takai" />
 
-          <h2>3. Anualidad — se cobra SOLO entre diciembre y marzo</h2>
-          <p>La anualidad mantiene activo el sistema y se cobra solo entre diciembre y marzo.</p>
+          <h2>3. Anualidad — se cobra SOLO entre diciembre y febrero</h2>
+          <p>La anualidad mantiene activo el sistema y se cobra solo entre diciembre y febrero.</p>
           <PriceTable rows={ANNUAL_PRICES} label="Precios de anualidad de Takai" />
           <div className="tk-legal-highlight">
             <p>

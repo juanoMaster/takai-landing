@@ -25,7 +25,7 @@ Todos los montos están en pesos chilenos (CLP).
 | 8 a 10 | $250.000 |
 | Más de 11 | A cotizar |
 
-### Anualidad — se cobra solo entre diciembre y marzo
+### Anualidad — se cobra solo entre diciembre y febrero
 
 | Cabañas | Precio |
 |---|---:|
@@ -34,7 +34,7 @@ Todos los montos están en pesos chilenos (CLP).
 | 8 a 10 | $550.000 |
 | Más de 11 | A cotizar |
 
-Mensaje obligatorio junto a las tablas: **“De abril a noviembre no paga nada.”**
+Mensaje obligatorio junto a las tablas: **“De marzo a noviembre no paga nada.”**
 
 Takai cobra cero comisión por reserva. No se publican planes alternativos, equivalencias por mes ni cobros por reserva.
 
