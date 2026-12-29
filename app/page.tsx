@@ -56,11 +56,11 @@ const FAQS: Faq[] = [
   },
   {
     q: "¿Cómo paga el huésped?",
-    a: "Puede pagar el anticipo por transferencia directamente a tu cuenta. No necesitas una máquina de tarjetas ni una cuenta de comercio. MercadoPago es opcional para quien ya lo tenga habilitado.",
+    a: "Puede pagar el anticipo por transferencia directamente a tu cuenta: revisas que llegó y confirmas. No necesitas una máquina de tarjetas ni una cuenta de comercio. Mercado Pago es opcional para quien ya lo tenga; si el pago con tarjeta se aprueba, la reserva queda confirmada al instante.",
   },
   {
     q: "¿El calendario evita las reservas duplicadas?",
-    a: "Sí. Cuando entra una solicitud, las fechas quedan bloqueadas para que nadie más pueda tomar la misma cabaña en esos días. También puedes bloquear fechas o anotar reservas recibidas por teléfono.",
+    a: "Sí. Cuando entra una solicitud, las fechas quedan bloqueadas para que nadie más pueda tomar la misma cabaña en esos días. Si el huésped no avisa su pago dentro de 3 horas, las fechas se liberan solas. También puedes bloquear días o anotar reservas recibidas por teléfono.",
   },
   {
     q: "¿Puedo cambiar precios, fotos y disponibilidad?",
@@ -76,11 +76,11 @@ const FAQS: Faq[] = [
   },
   {
     q: "¿Cuánto demora en estar lista mi página?",
-    a: "Una vez que recibimos tus fotos, precios y reglas, tu página puede quedar lista en horas. No necesitas esperar semanas ni saber de tecnología.",
+    a: "Si te registras en línea, queda lista al terminar el formulario. Si prefieres que la armemos nosotros, puede estar en horas desde que recibimos tus fotos, precios y reglas. No necesitas saber de tecnología.",
   },
   {
     q: "¿Puedo registrarme sin hablar primero por WhatsApp?",
-    a: "Sí. El formulario en línea está abierto a cualquier hora: cargas los datos de tu negocio, tus cabañas con sus precios y la cuenta donde recibes las transferencias. Tu página y tu panel quedan listos al terminar, con 30 días de prueba gratis. La activación se paga antes de que termine la prueba.",
+    a: "Sí. El formulario en línea está abierto a cualquier hora: cargas los datos de tu negocio, tus cabañas con sus precios, tus condiciones y la cuenta donde recibes las transferencias. Tu página y tu panel quedan listos al terminar, con 30 días de prueba gratis. La activación se paga antes de que termine la prueba.",
   },
   {
     q: "¿Puedo recibir reservas todo el año?",
@@ -227,9 +227,9 @@ export default function Home() {
                 <Frame url="panel del propietario · calendario">
                   <Image
                     src="/imagenes/panel-calendario.webp"
-                    alt="Panel del propietario en Takai con calendario de reservas confirmadas, pendientes y manuales"
+                    alt="Panel del propietario en Takai: el mes con reservas pagadas, pendientes y anotadas a mano"
                     width={1920}
-                    height={1008}
+                    height={1254}
                     priority
                     sizes="(min-width: 768px) 55vw, 100vw"
                     className="tk-image-fluid"
@@ -242,7 +242,7 @@ export default function Home() {
                   </div>
                   <p className="tk-booking-notice-title">Nueva solicitud de reserva</p>
                   <p className="tk-booking-notice-detail">
-                    Casa 1 · 21–25 jul · 2 personas
+                    Coihue · 22–26 ene · 4 personas
                     <br />
                     Fechas apartadas en el calendario ✓
                   </p>
@@ -316,12 +316,12 @@ export default function Home() {
             </div>
 
             <Reveal className="tk-process-product" delay={180}>
-              <Frame url="página de reservas · disponibilidad y datos del huésped">
+              <Frame url="página de reservas · el huésped elige sus fechas">
                 <Image
                   src="/imagenes/reserva-formulario.webp"
-                  alt="Formulario de reserva Takai con fechas, disponibilidad y datos de contacto"
+                  alt="Formulario de reserva de Takai: calendario con los días libres, los ocupados y la estadía elegida"
                   width={1920}
-                  height={1018}
+                  height={1019}
                   sizes="(min-width: 768px) 80vw, 100vw"
                   className="tk-image-fluid"
                 />
@@ -385,7 +385,7 @@ export default function Home() {
                 { title: "Tu página y tu dominio", text: "Una página con tu nombre, fotos y reglas. Si quieres, puede funcionar en un dominio propio como micabana.cl." },
                 { title: "Reservas a cualquier hora", text: "El huésped revisa la disponibilidad y envía su solicitud sin esperar una respuesta por teléfono." },
                 { title: "Calendario sin duplicados", text: "Cada solicitud aparta las fechas. También puedes bloquear días o registrar reservas que tomaste por otro canal." },
-                { title: "Cobro por transferencia", text: "El anticipo llega directo a tu cuenta. MercadoPago queda como opción para quien ya lo tenga habilitado." },
+                { title: "Cobro por transferencia", text: "El anticipo llega directo a tu cuenta. Mercado Pago queda como opción para quien ya lo tenga habilitado." },
                 { title: "Panel autoadministrable", text: "Cambia precios, sube fotos, bloquea fechas y anota reservas desde tu teléfono o computador." },
                 { title: "Precios por temporada", text: "Define una vez el valor de verano o vacaciones y el sistema aplica el precio cuando corresponde." },
               ].map((feature, index) => (
@@ -497,10 +497,10 @@ export default function Home() {
                   <p className="tk-signup-card-label">Qué te va a pedir el formulario</p>
                   <ol className="tk-signup-steps">
                     {[
-                      { title: "Tu negocio", text: "Nombre, dónde estás y cómo te contactamos." },
+                      { title: "Tu negocio", text: "Nombre, dónde estás, cómo te contactamos y el diseño de tu página." },
                       { title: "Tus cabañas", text: "Cuántas son, para cuántas personas y su precio por noche." },
-                      { title: "Dónde recibes tu dinero", text: "Los datos de la cuenta a la que te transfiere el huésped." },
-                      { title: "Revisa y confirma", text: "Verificas todo y recibes el enlace a tu panel." },
+                      { title: "Reservas y pagos", text: "Tu anticipo, tu política de cancelación y la cuenta donde te transfiere el huésped." },
+                      { title: "Confirmar", text: "Revisas todo y entras a tu panel al instante." },
                     ].map((step, index) => (
                       <li key={step.title} className="tk-signup-step">
                         <span className="tk-signup-step-number" aria-hidden="true">0{index + 1}</span>

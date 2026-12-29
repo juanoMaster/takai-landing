@@ -34,7 +34,7 @@ export const articles: Article[] = [
     description:
       "WhatsApp sirve para conversar, pero no para mostrar disponibilidad ni bloquear fechas. Ordena tus reservas sin vivir pendiente del teléfono.",
     date: "2026-04-01",
-    updatedDate: "2026-08-11",
+    updatedDate: "2026-12-29",
     readTime: "5 min",
     sections: [
       {
@@ -78,7 +78,7 @@ export const articles: Article[] = [
     description:
       "Revisa la activación y la anualidad vigentes de Takai según tu número de cabañas. Sin cobros por reserva y sin pagos entre marzo y noviembre.",
     date: "2026-04-08",
-    updatedDate: "2026-08-11",
+    updatedDate: "2026-12-29",
     readTime: "5 min",
     sections: [
       {
@@ -115,7 +115,7 @@ export const articles: Article[] = [
       },
       {
         body:
-          "Para comparar bien, calcula el tramo que corresponde a tu número de cabañas y revisa qué tareas dejarás de hacer a mano. El precio debe ser claro antes de empezar; si administras más de 11 cabañas, el valor se cotiza según tu operación.",
+          "Para comparar bien, calcula el tramo que corresponde a tu número de cabañas y revisa qué tareas dejarás de hacer a mano. El precio debe ser claro antes de empezar; desde 11 cabañas, el valor se cotiza según tu operación.",
       },
     ],
   },
@@ -125,7 +125,7 @@ export const articles: Article[] = [
     description:
       "Cinco problemas habituales que puedes evitar con disponibilidad visible, un calendario único y un proceso claro para confirmar cada reserva.",
     date: "2026-04-15",
-    updatedDate: "2026-08-11",
+    updatedDate: "2026-12-29",
     readTime: "5 min",
     sections: [
       {
@@ -155,7 +155,7 @@ export const articles: Article[] = [
       {
         heading: "5. No definir cómo confirmas y cobras",
         body:
-          "Deja claro cuánto debe transferir el huésped, a qué cuenta y qué ocurre después. Cuando recibes una solicitud, revisas el pago y confirmas desde el panel. Mercado Pago puede ser una alternativa para quien ya lo tenga, pero no es obligatorio para usar Takai.",
+          "Deja claro cuánto debe transferir el huésped, a qué cuenta y qué ocurre después. Cuando recibes una solicitud, revisas la transferencia y confirmas desde el panel; si el huésped no avisa su pago dentro de 3 horas, las fechas se liberan solas. Mercado Pago puede ser una alternativa para quien ya lo tenga, pero no es obligatorio para usar Takai.",
       },
       {
         heading: "La regla que evita la mayoría de estos problemas",
@@ -174,7 +174,7 @@ export const articles: Article[] = [
     description:
       "Un portal externo y una página propia cumplen funciones distintas. Aprende cuándo usar cada canal y cómo conservar el control de tus reservas directas.",
     date: "2026-04-22",
-    updatedDate: "2026-08-11",
+    updatedDate: "2026-12-29",
     readTime: "6 min",
     sections: [
       {
@@ -223,7 +223,7 @@ export const articles: Article[] = [
     description:
       "Qué debe incluir un sistema para que administres disponibilidad, precios y cobros sin depender de mensajes ni pagar comisión por reserva.",
     date: "2026-04-29",
-    updatedDate: "2026-08-11",
+    updatedDate: "2026-12-29",
     readTime: "7 min",
     sections: [
       {
@@ -263,12 +263,12 @@ export const articles: Article[] = [
       {
         heading: "Así funciona Takai",
         body:
-          "Primero preparamos tu página con las cabañas, fotos, precios y reglas. Luego el huésped revisa la disponibilidad y envía su reserva. La fecha queda bloqueada y tú revisas la información para confirmar desde el panel. Tu página puede quedar lista en horas, no en semanas.",
+          "Primero creas tu página en línea con tus cabañas, fotos, precios y reglas, o la preparamos nosotros. Luego el huésped revisa la disponibilidad y envía su reserva. La fecha queda bloqueada y tú revisas la información para confirmar desde el panel. Tu página puede quedar lista el mismo día, no en semanas.",
       },
       {
         heading: "Cómo se cobra el servicio",
         body:
-          "La activación cuesta $99.000 para 1 a 3 cabañas, $150.000 para 4 a 7 y $250.000 para 8 a 10; para más de 11, el valor es a cotizar. " + ANNUAL_SUMMARY,
+          "La activación cuesta $99.000 para 1 a 3 cabañas, $150.000 para 4 a 7 y $250.000 para 8 a 10; desde 11, el valor se cotiza. " + ANNUAL_SUMMARY,
         highlight: LOW_SEASON_MESSAGE,
       },
       {

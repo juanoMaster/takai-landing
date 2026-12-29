@@ -4,7 +4,7 @@ import { articles } from "@/lib/articles"
 const BASE = "https://www.takai.cl"
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastUpdated = new Date("2026-08-11T00:00:00-04:00")
+  const lastUpdated = new Date("2026-12-29T00:00:00-03:00")
   return [
     { url: BASE, lastModified: lastUpdated, changeFrequency: "weekly", priority: 1 },
     { url: BASE + "/blog", lastModified: lastUpdated, changeFrequency: "weekly", priority: 0.7 },
