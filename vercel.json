@@ -39,6 +39,11 @@
       "source": "/index.html",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/afiliados",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }

@@ -66,7 +66,7 @@ export default function TerminosPage() {
           Términos de Servicio
         </h1>
         <p className="tk-editorial-date tk-muted">
-          Última actualización: 22 de diciembre de 2026
+          Última actualización: 29 de diciembre de 2026
         </p>
 
         <article className="tk-legal">
@@ -89,37 +89,54 @@ export default function TerminosPage() {
             el propietario y su huésped.
           </p>
 
-          <h2>2. Activación — pago único al incorporarse</h2>
-          <p>La activación se paga una sola vez al incorporarse. Sus precios vigentes son:</p>
+          <h2>2. Prueba y activación</h2>
+          <p>
+            La cuenta se crea en línea y parte con <strong>30 días de prueba gratis</strong>, sin tarjeta. La activación
+            se paga una sola vez, antes de que termine la prueba:
+          </p>
           <PriceTable rows={ACTIVATION_PRICES} label="Precios de activación de Takai" />
+          <p>
+            Si la prueba termina sin el pago, la página deja de mostrarse y el panel solo permite pagar; al pagar, todo
+            vuelve como estaba. Una cuenta que nunca se activa se borra, con sus datos y sus fotos, a los 6 meses de
+            creada. Avisamos por correo antes de cada paso.
+          </p>
 
           <h2>3. Anualidad — se cobra SOLO entre diciembre y febrero</h2>
-          <p>La anualidad mantiene activo el sistema y se cobra solo entre diciembre y febrero.</p>
+          <p>
+            La anualidad mantiene activo el sistema. Se emite en diciembre y se puede pagar hasta el 20 de enero.
+          </p>
           <PriceTable rows={ANNUAL_PRICES} label="Precios de anualidad de Takai" />
           <div className="tk-legal-highlight">
             <p>
               {LOW_SEASON_MESSAGE}
             </p>
           </div>
-          <p>Todos los montos de las tablas están expresados en pesos chilenos (CLP).</p>
+          <p>
+            Quien paga la activación entre diciembre y febrero paga también la anualidad de esa temporada, con al menos
+            15 días de plazo: desde el 11 de enero tiene 10 % de descuento y en febrero, 15 %. Una cuenta nueva recibe
+            reservas para fechas de diciembre a febrero; recibirlas en cualquier fecha del año es un extra de $50.000
+            por temporada. Todos los montos están en pesos chilenos (CLP).
+          </p>
 
           <h2>4. Cero comisión y pagos directos</h2>
           <p>
             <strong>Takai no cobra comisión ni aplica cargos por reserva.</strong> El monto que el huésped paga por el
-            alojamiento pertenece íntegramente al propietario.
+            alojamiento pertenece íntegramente al propietario. Los acuerdos particulares anteriores a estos términos se
+            mantienen mientras estén vigentes.
           </p>
           <p>
             El pago se realiza directamente del huésped al propietario por transferencia bancaria. Mercado Pago es
-            opcional para el propietario que ya disponga de ese medio de pago. Cuando se utiliza, su procesamiento se
-            rige por las condiciones del proveedor correspondiente. Takai no recauda ni custodia el dinero de las
-            reservas y no almacena datos completos de tarjetas.
+            opcional para el propietario que ya disponga de ese medio de pago, y su procesamiento se rige por las
+            condiciones de ese proveedor. Takai no recauda ni custodia el dinero de las reservas y no almacena datos
+            completos de tarjetas.
           </p>
 
           <h2>5. Solicitud y confirmación de reservas</h2>
           <p>
-            El huésped ingresa su solicitud en la página del alojamiento y el sistema registra la reserva y bloquea
-            las fechas correspondientes. <strong>El propietario siempre revisa y confirma o rechaza la reserva.</strong>
-            Takai no confirma reservas en su nombre.
+            Al enviar su solicitud, el huésped deja bloqueadas esas fechas. Si paga por transferencia,{" "}
+            <strong>el propietario revisa el pago y confirma o rechaza la reserva</strong>; si el huésped no avisa que
+            transfirió dentro de 3 horas, la solicitud se cancela y las fechas se liberan solas. Si el propietario
+            conectó Mercado Pago y el pago se aprueba, la reserva queda confirmada al instante.
           </p>
           <p>
             El propietario debe mantener actualizados la disponibilidad, los precios, las condiciones de pago y las
@@ -151,9 +168,10 @@ export default function TerminosPage() {
 
           <h2>9. Protección de datos</h2>
           <p>
-            El tratamiento de datos personales se describe en nuestra <a href="/privacidad">Política de Privacidad</a>.
-            A la fecha de estos términos rige en Chile la Ley N° 19.628 sobre Protección de la Vida Privada. Las
-            modificaciones introducidas por la Ley N° 21.719 entran en vigor el 1 de diciembre de 2026.
+            El tratamiento de los datos del propietario se describe en nuestra{" "}
+            <a href="/privacidad">Política de Privacidad</a>. De los datos de sus huéspedes el responsable es el
+            propietario: Takai los guarda y procesa por su encargo, solo para gestionar las reservas, según la{" "}
+            <a href="https://reservas.takai.cl/privacidad">política para huéspedes</a>.
           </p>
 
           <h2>10. Cambios a estos términos</h2>
